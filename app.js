@@ -1,7 +1,7 @@
 let unlocked = false;
 
 // Stripe paywall link
-const stripeLink = "https://buy.stripe.com/YOUR_REAL_LINK";
+const stripeLink = "https://buy.stripe.com/test_28E00kbk8fTc3mk792gnK00";
 
 // When user clicks Download
 document.getElementById("downloadBtn").onclick = function () {
