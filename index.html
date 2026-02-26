@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gene Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Gene Expression Analyzer</h1>
+
+<p>
+This Excel template automatically calculates gene expression
+from RT-PCR data including averages, SD, delta Cq, and expression values.
+</p>
+
+<h2>How It Works</h2>
+
+<!-- STEP 1 -->
+<h3>Step 1 — Enter Your Data</h3>
+
+<div class="step-row">
+
+  <div class="step-text">
+    Copy and paste your raw RT-PCR values into the Cq column of the template.
+    The spreadsheet validates and prepares the data automatically.
+  </div>
+
+  <img src="ScreenshotEnterData.png" class="step-img img-step1">
+
+</div>
+
+
+<!-- STEP 2 -->
+<h3>Step 2 — Automatic Results</h3>
+
+<div class="step-row reverse">
+
+  <img src="ScreenshotGetResults.png" class="step-img img-step2">
+
+  <div class="step-text">
+    The template instantly calculates averages, SD, delta Cq,
+    and gene expression values — no manual formulas needed.
+  </div>
+
+</div>
+
+<br><br>
+
+<button id="downloadBtn">
+  Download Template
+</button>
+
+<p id="message"></p>
+
+<h3>Unlock Download</h3>
+
+<input id="codeInput" placeholder="Enter unlock code">
+<button onclick="unlock()">Unlock</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>

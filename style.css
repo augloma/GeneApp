@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+  max-width: 800px;
+  margin: auto;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Step layout */
+
+.step-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.step-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.step-img {
+  width: 175px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.step-text {
+  flex: 1;
+  min-width: 280px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Mobile layout */
+
+@media (max-width: 750px) {
+  .step-row,
+  .step-row.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+/* Individual image sizing */
+
+.img-step1 {
+  width: 35%;
+  max-width: 150px;
+}
+
+.img-step2 {
+  width: 55%;
+  max-width: 400px;
+}
